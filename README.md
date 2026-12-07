@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Design system
+
+Visit `/design-system` to preview the Shopify Theme Builder color, type, spacing,
+radius, shadow, button, and reusable component styles. Shared UI components are
+in `components/ui.tsx`, with design tokens defined in `app/globals.css`.
+
 ## Getting Started
 
 First, run the development server:

@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local agent configuration and memory
+/.claude/settings.local.json
+/.jolli/
