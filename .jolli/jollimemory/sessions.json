@@ -1,0 +1,11 @@
+{
+	"version": 1,
+	"sessions": {
+		"48c09ef1-f16c-49b7-b81d-b2f2036772a2": {
+			"sessionId": "48c09ef1-f16c-49b7-b81d-b2f2036772a2",
+			"transcriptPath": "/Users/shrushti/.copilot/session-state/48c09ef1-f16c-49b7-b81d-b2f2036772a2/events.jsonl",
+			"updatedAt": "2026-12-07T10:33:54.998Z",
+			"source": "claude"
+		}
+	}
+}

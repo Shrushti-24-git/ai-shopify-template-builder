@@ -1,0 +1,186 @@
+[2026-12-06T13:57:18.308Z] INFO  [UpdateCheck] [trace=503beac96db30b7c3c2d63a2e5f58fa2] Spawned detached update-check refresh (PID: 10586)
+[2026-12-06T13:57:21.121Z] INFO  [EnsureGlobalDaemon] [trace=8d36d7a48f88b8dfe99926efd3090c7e] spawned global daemon ensure helper (pid 10658)
+[2026-12-06T13:57:42.562Z] INFO  [StorageFactory] [trace=f0b236fb5a3381bcd4a735269c93a3c4] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:01:40.890Z] INFO  [SessionTracker] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Config saved to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:23.372Z] INFO  [activate] Activating JolliMemory extension {"workspaceRoot":"/Users/shrushti/Project/ai-shopify-template-builder","extensionPath":"/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18"}
+[2026-12-06T14:04:23.451Z] INFO  [initialLoad] Loading all panels
+[2026-12-06T14:04:23.459Z] INFO  [PlanService] detectPlans found 0 plans (0 in registry)
+[2026-12-06T14:04:23.459Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-06T14:04:23.459Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-12-06T14:04:23.459Z] INFO  [SkillProjection] projectActiveSkills: 0 active (0 in registry)
+[2026-12-06T14:04:23.462Z] INFO  [Sync:VsCodeBootstrap] Memory Bank sync engine built (auto-sync off — manual only)
+[2026-12-06T14:04:23.490Z] INFO  [StorageFactory] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:23.531Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:23.536Z] INFO  [RepoProfile] manual-disable MIGRATE → manuallyDisabled=false (pid=8872, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, fence=none, from=legacy-marker) ←  at wY (/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:117:909) | at /Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:118:953 | at async Ef (/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:3:5846) | at async fY (/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:118:572) | at async yo (/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:118:475) | at async t.refreshHookPathsIfStale (/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist/Extension.js:4026:18339)
+[2026-12-06T14:04:23.537Z] INFO  [RepoProfile] manual-disable read → false (by=migrate:legacy-marker, pid=8872, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=undefined fence=none)
+[2026-12-06T14:04:23.537Z] INFO  [bridge] Own dist-paths/vscode missing, stale, or pointing elsewhere — re-enabling
+[2026-12-06T14:04:23.537Z] INFO  [bridge] enable() called
+[2026-12-06T14:04:23.538Z] INFO  [Installer] Installing Jolli Memory hooks
+[2026-12-06T14:04:23.552Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:23.553Z] INFO  [DistPathWriter] Wrote dist-paths/vscode (version=0.99.18, distDir=/Users/shrushti/.vscode/extensions/jolli.jollimemory-vscode-0.99.18/dist)
+[2026-12-06T14:04:23.555Z] INFO  [StorageFactory] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:23.605Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:23.608Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 3) to /Users/shrushti/Project/ai-shopify-template-builder/.agents/skills/jolli-recall/SKILL.md
+[2026-12-06T14:04:23.608Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 3) to /Users/shrushti/Project/ai-shopify-template-builder/.agents/skills/jolli-search/SKILL.md
+[2026-12-06T14:04:23.609Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 6) to /Users/shrushti/Project/ai-shopify-template-builder/.agents/skills/jolli-local-run/SKILL.md
+[2026-12-06T14:04:23.610Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to /Users/shrushti/Project/ai-shopify-template-builder/.agents/skills/jolli-remote-run/SKILL.md
+[2026-12-06T14:04:23.610Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 9) to /Users/shrushti/Project/ai-shopify-template-builder/.agents/skills/jolli/SKILL.md
+[2026-12-06T14:04:23.616Z] INFO  [StorageFactory] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:23.658Z] INFO  [GitExclude] Updated /Users/shrushti/Project/ai-shopify-template-builder/.git/info/exclude with 7 Jolli skill exclude paths
+[2026-12-06T14:04:23.659Z] INFO  [McpRegistration] Registered MCP server in /Users/shrushti/Project/ai-shopify-template-builder/.mcp.json
+[2026-12-06T14:04:23.660Z] INFO  [CodexTomlWriter] Registered Codex MCP server in /Users/shrushti/.codex/config.toml
+[2026-12-06T14:04:23.661Z] INFO  [JsonMcpWriter] Registered MCP server in /Users/shrushti/.config/opencode/opencode.json
+[2026-12-06T14:04:23.661Z] INFO  [JsonMcpWriter] Registered MCP server in /Users/shrushti/Library/Application Support/Code/User/mcp.json
+[2026-12-06T14:04:23.662Z] INFO  [GitHookInstaller] Git post-commit hook installed
+[2026-12-06T14:04:23.663Z] INFO  [GitHookInstaller] Git post-rewrite hook installed
+[2026-12-06T14:04:23.664Z] INFO  [GitHookInstaller] Git prepare-commit-msg hook installed
+[2026-12-06T14:04:23.665Z] INFO  [GitHookInstaller] Git post-merge hook installed
+[2026-12-06T14:04:23.666Z] INFO  [GitHookInstaller] Git pre-push hook installed
+[2026-12-06T14:04:23.669Z] INFO  [SessionTracker] Config saved to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:23.669Z] INFO  [Installer] Codex detected — enabled Codex session discovery
+[2026-12-06T14:04:23.671Z] INFO  [SessionTracker] Config saved to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:23.671Z] INFO  [Installer] OpenCode detected — enabled OpenCode session discovery
+[2026-12-06T14:04:23.672Z] INFO  [SessionTracker] Config saved to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:23.672Z] INFO  [Installer] GitHub Copilot detected (CLI=false, Chat=true) — enabled session discovery
+[2026-12-06T14:04:23.672Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-12-06T14:04:23.672Z] INFO  [Installer] Installation complete
+[2026-12-06T14:04:23.672Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:23.679Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-12-06T14:04:23.679Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-12-06T14:04:23.761Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, hermesHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/undefined, gemini=false/undefined, enabledWorktrees=1, opencode=true/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:23.761Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-12-06T14:04:23.761Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:23.765Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:23.787Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:23.830Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:23.831Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:23.832Z] INFO  [PlanService] detectPlans found 0 plans (0 in registry)
+[2026-12-06T14:04:23.832Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-06T14:04:23.832Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-12-06T14:04:23.832Z] INFO  [SkillProjection] projectActiveSkills: 0 active (0 in registry)
+[2026-12-06T14:04:23.833Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:23.918Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:23.921Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:23.922Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:23.922Z] INFO  [StorageFactory] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:24.087Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:24.087Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:24.093Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:04:24.118Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:04:24.179Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:04:24.179Z] INFO  [RepoProfile] manual-disable read → false (by=manuallyDisabled, pid=8872, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=none)
+[2026-12-06T14:04:43.233Z] INFO  [Installer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Installing Jolli Memory hooks
+[2026-12-06T14:04:43.269Z] INFO  [DispatchScripts] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Wrote resolve-dist-path, run-hook, and run-cli scripts to /Users/shrushti/.jolli/jollimemory
+[2026-12-06T14:04:43.270Z] INFO  [DistPathWriter] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Wrote dist-paths/cli (version=0.99.18, distDir=/opt/homebrew/lib/node_modules/@jolli.ai/cli/dist)
+[2026-12-06T14:04:43.315Z] INFO  [McpRegistration] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Registered MCP server in /Users/shrushti/Project/ai-shopify-template-builder/.mcp.json
+[2026-12-06T14:04:43.316Z] INFO  [CodexTomlWriter] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Codex MCP server already registered in /Users/shrushti/.codex/config.toml — no write needed
+[2026-12-06T14:04:43.316Z] INFO  [JsonMcpWriter] [trace=f0b236fb5a3381bcd4a735269c93a3c4] MCP server already registered in /Users/shrushti/.config/opencode/opencode.json — no write needed
+[2026-12-06T14:04:43.316Z] INFO  [JsonMcpWriter] [trace=f0b236fb5a3381bcd4a735269c93a3c4] MCP server already registered in /Users/shrushti/Library/Application Support/Code/User/mcp.json — no write needed
+[2026-12-06T14:04:43.319Z] INFO  [StorageFactory] [trace=f0b236fb5a3381bcd4a735269c93a3c4] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:43.408Z] INFO  [SchemaV5Migration] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-12-06T14:04:43.408Z] INFO  [Installer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-12-06T14:04:43.409Z] INFO  [RepoProfile] [trace=f0b236fb5a3381bcd4a735269c93a3c4] manual-disable WRITE false (pid=10693, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json) ←  at E (file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/RepoProfile.js:112:28) | at Q (file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/RepoProfile.js:139:97) | at process.processTicksAndRejections (node:internal/process/task_queues:104:5) | at async vr (file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/Installer.js:3196:7) | at async B_ (file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/Api.js:9614:15) | at async SE (file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/Api.js:11784:5) | at async file:///opt/homebrew/lib/node_modules/@jolli.ai/cli/dist/Cli.js:72:7
+[2026-12-06T14:04:43.410Z] INFO  [RepoProfile] [trace=f0b236fb5a3381bcd4a735269c93a3c4] manual-disable write → false (by=explicit:false, pid=10693, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=none)
+[2026-12-06T14:04:43.410Z] INFO  [Installer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Installation complete
+[2026-12-06T14:04:45.004Z] INFO  [StorageFactory] [trace=f0b236fb5a3381bcd4a735269c93a3c4] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:45.078Z] INFO  [StorageFactory] [trace=f0b236fb5a3381bcd4a735269c93a3c4] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:57.430Z] INFO  [BackfillEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Back-fill start: cwd=/Users/shrushti/Project/ai-shopify-template-builder candidates=1 dryRun=false minTier=low
+[2026-12-06T14:04:57.451Z] INFO  [StorageFactory] [trace=f0b236fb5a3381bcd4a735269c93a3c4] StorageFactory.create: route=uncutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:04:57.547Z] INFO  [BackfillEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Back-fill: 1/1 commits lack a summary
+[2026-12-06T14:04:57.562Z] INFO  [RawTranscriptScanner] [trace=f0b236fb5a3381bcd4a735269c93a3c4] No Claude projects dir at /Users/shrushti/.claude/projects: ENOENT: no such file or directory, scandir '/Users/shrushti/.claude/projects'
+[2026-12-06T14:04:57.593Z] INFO  [CommitTargetIndex] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Target index: 1 commits, 17 files
+[2026-12-06T14:04:57.593Z] INFO  [BackfillEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Back-fill indexes: 0 transcript session(s), 1 target commit(s), worktree roots=["/Users/shrushti/Project/ai-shopify-template-builder"]
+[2026-12-06T14:04:57.635Z] INFO  [CommitAttributor] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Attribution: 0 attributed, 1 skipped (of 1 emitted)
+[2026-12-06T14:04:57.666Z] INFO  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Commit 16bc6a7b: Initial commit from Create Next App
+[2026-12-06T14:04:57.681Z] WARN  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Diff failed, trying diff of HEAD against empty tree
+[2026-12-06T14:04:57.739Z] WARN  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Diff exceeds 150000-char budget (259332 chars) — prepending --stat file list and truncating body
+[2026-12-06T14:04:57.772Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Generating summary for commit 16bc6a7b
+[2026-12-06T14:04:57.772Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Context: transcript=0, files=0, lines=0+0
+[2026-12-06T14:04:57.772Z] INFO  [LlmClient] [trace=f0b236fb5a3381bcd4a735269c93a3c4] LLM call: action=summarize source=jolli-proxy
+[2026-12-06T14:04:57.773Z] INFO  [LlmClient] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Proxy LLM call: action=summarize url=https://jollidev.com/api/push/llm/complete
+[2026-12-06T14:05:13.757Z] INFO  [LlmClient] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Proxy LLM response: action=summarize latency=15984ms headers=15984ms
+[2026-12-06T14:05:13.759Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Parsed 2 topic(s) from delimited text format
+[2026-12-06T14:05:13.759Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Summary parsed: 2 topic(s), response length: 3233 chars
+[2026-12-06T14:05:13.759Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4]   Topic 1: Scaffolded new Next.js project with Tailwind and custom build settings
+[2026-12-06T14:05:13.759Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4]   Topic 2: Added agent instructions file for AI coding assistants working in this repo
+[2026-12-06T14:05:13.759Z] INFO  [Summarizer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Recap (622 chars): This commit established the initial codebase for the project using Create Next App, setting up the standard application 
+[2026-12-06T14:05:13.846Z] INFO  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Creating orphan branch 'jollimemory/summaries/v3' using plumbing commands
+[2026-12-06T14:05:13.912Z] INFO  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Orphan branch 'jollimemory/summaries/v3' created successfully
+[2026-12-06T14:05:13.996Z] INFO  [GitOps] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-12-06T14:05:13.998Z] INFO  [MetadataManager] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Branch mapping created: backfilled → backfilled
+[2026-12-06T14:05:14.029Z] INFO  [MetadataManager] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Manifest updated: backfilled/initial-commit-from-create-next-app-16bc6a7b.md (commit)
+[2026-12-06T14:05:14.029Z] INFO  [FolderStorage] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Markdown generated: backfilled/initial-commit-from-create-next-app-16bc6a7b.md
+[2026-12-06T14:05:14.030Z] INFO  [FolderStorage] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Wrote 3 files, deleted 0 (Add summary for 16bc6a7b: Initial commit from Create Next App)
+[2026-12-06T14:05:14.030Z] INFO  [SummaryStore] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Summary stored successfully for commit 16bc6a7b
+[2026-12-06T14:05:14.030Z] INFO  [BackfillEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Back-fill generated 16bc6a7b via diff-only (2 topics)
+[2026-12-06T14:05:14.030Z] INFO  [BackfillEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] Back-fill complete: generated=1 skipped=0 errors=0 (of 1 candidates)
+[2026-12-06T14:05:14.090Z] ERROR [OpenCodeDiscoverer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:05:14.094Z] WARN  [DbBackfill] [trace=f0b236fb5a3381bcd4a735269c93a3c4] opencode scan failed -- back-fill falls back to per-repo scans for it: opencode scan failed (schema): no such table: session
+[2026-12-06T14:05:14.295Z] INFO  [DbBackfill] [trace=f0b236fb5a3381bcd4a735269c93a3c4] ai-shopify-template-builder: 1 of 1 summary events unchanged, skipping their projection
+[2026-12-06T14:05:14.298Z] ERROR [OpenCodeDiscoverer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:05:14.541Z] INFO  [SotImport] [trace=f0b236fb5a3381bcd4a735269c93a3c4] orphan import for local:0ed7be9dbf4cd86ad24e374d030d3549: %o
+[2026-12-06T14:05:14.556Z] INFO  [DbBackfill] [trace=f0b236fb5a3381bcd4a735269c93a3c4] bootstrapped ai-shopify-template-builder: 3 events applied
+[2026-12-06T14:05:14.592Z] INFO  [AutoCutover] [trace=f0b236fb5a3381bcd4a735269c93a3c4] auto-cutover: attempting for /Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:05:14.870Z] INFO  [SotImport] [trace=f0b236fb5a3381bcd4a735269c93a3c4] orphan import for local:0ed7be9dbf4cd86ad24e374d030d3549: %o
+[2026-12-06T14:05:15.028Z] INFO  [CutoverEngine] [trace=f0b236fb5a3381bcd4a735269c93a3c4] cutover committed for local:0ed7be9dbf4cd86ad24e374d030d3549 at version 1
+[2026-12-06T14:05:15.028Z] INFO  [AutoCutover] [trace=f0b236fb5a3381bcd4a735269c93a3c4] auto-cutover: /Users/shrushti/Project/ai-shopify-template-builder is now served from SQLite
+[2026-12-06T14:05:15.050Z] INFO  [DashboardServer] [trace=f0b236fb5a3381bcd4a735269c93a3c4] dashboard listening on 127.0.0.1:1818
+[2026-12-06T14:22:52.762Z] INFO  [PlanService] detectPlans found 0 plans (0 in registry)
+[2026-12-06T14:22:52.762Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-12-06T14:22:52.762Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-06T14:22:52.762Z] INFO  [SkillProjection] projectActiveSkills: 0 active (0 in registry)
+[2026-12-06T14:22:52.766Z] INFO  [StorageFactory] StorageFactory.create: route=cutover, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:22:52.842Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-06T14:22:52.860Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-06T14:22:52.921Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-12-06T14:22:55.392Z] INFO  [PrePushHook] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] pre-push hook: remote=origin budget=3000ms
+[2026-12-06T14:22:55.394Z] INFO  [RepoProfile] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] manual-disable read → false (by=manuallyDisabled, pid=13962, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=2026-12-06T14:05:14.593Z)
+[2026-12-06T14:22:55.404Z] INFO  [PushPendingStore] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] Enqueued 1 new push-pending entries (branch=main)
+[2026-12-06T14:22:55.405Z] INFO  [PrePushHook] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] pre-push: recorded 1 commit(s) across 1 pushed ref(s)
+[2026-12-06T14:22:55.413Z] INFO  [PrePushHook] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] pre-push: worker spawned (pushId=5f4e7ab7cbd47739fb453fa371f5a87e) — watching for 2977ms
+[2026-12-06T14:22:55.500Z] INFO  [RepoProfile] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] manual-disable read → false (by=manuallyDisabled, pid=13966, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=2026-12-06T14:05:14.593Z)
+[2026-12-06T14:22:55.502Z] INFO  [PushExecutor] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] processPushPending(pre-push): 1 pending entr(ies) (filtered to 1 hash(es))
+[2026-12-06T14:22:55.513Z] INFO  [PushExecutor] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] processPushPending(pre-push): claimed 1/1 candidate(s)
+[2026-12-06T14:22:55.527Z] INFO  [StorageFactory] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] StorageFactory.create: route=legacy-fenced, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-06T14:22:55.568Z] INFO  [PushExecutor] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] processPushPending(pre-push): triage — withMemory=0 noMemory=1 mergedChildren=0
+[2026-12-06T14:22:55.568Z] INFO  [PrePushWorker] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] PrePushWorker(pre-push): drain done — pushed=0 failed=0 noMemory=1 (no candidates with memory)
+[2026-12-06T14:22:55.569Z] INFO  [PushExecutor] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] processPushPending(pre-push): 1 pending entr(ies)
+[2026-12-06T14:22:55.614Z] INFO  [PrePushHook] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] pre-push: worker finished — 1 outcome(s) (no candidates with memory)
+[2026-12-06T14:22:56.372Z] INFO  [PushExecutor] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] processPushPending(pre-push): no candidate confirmed on the remote yet — keeping 1 entr(ies)
+[2026-12-06T14:22:56.372Z] INFO  [PrePushWorker] [trace=5f4e7ab7cbd47739fb453fa371f5a87e] PrePushWorker(pre-push): confirmed tail pass — pushed=0 failed=0 (push not confirmed)
+[2026-12-07T10:07:12.963Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-07T10:26:03.765Z] INFO  [McpProxy] [trace=1c183c469552dd45245b1e5f8b0a71eb] Spawned MCP daemon (pid 22339) for /Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:26:04.304Z] INFO  [SkillAutoRefresh] [trace=26ce1904ac3bbdcb9c746a1bf2d01b39] Refreshed Jolli skills at /Users/shrushti/Project/ai-shopify-template-builder for version 0.99.18
+[2026-12-07T10:26:04.340Z] INFO  [StorageFactory] [trace=26ce1904ac3bbdcb9c746a1bf2d01b39] StorageFactory.create: route=legacy-fenced, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:26:06.415Z] INFO  [McpServer] [trace=26ce1904ac3bbdcb9c746a1bf2d01b39] MCP runtime ready: 10/10 built-in (insideRepo=true) + 23 platform tool(s), gate=open, manifest=ok
+[2026-12-07T10:26:06.417Z] INFO  [McpDaemon] [trace=26ce1904ac3bbdcb9c746a1bf2d01b39] MCP daemon listening on /var/folders/11/362xsydx1737cdmlj0mscnrc0000gn/T/.jolli-mcp-501/af18de2fb58f80fc.sock (cwd=/Users/shrushti/Project/ai-shopify-template-builder, version=0.99.18)
+[2026-12-07T10:26:06.509Z] INFO  [McpProxy] [trace=1c183c469552dd45245b1e5f8b0a71eb] Attached to MCP daemon 22339 (v0.99.18) for /Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:26:06.523Z] INFO  [McpServer] MCP client connected: vscode-agent-host/1.149.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-12-07T10:28:53.707Z] INFO  [McpProxy] [trace=f0b64b1c6d9268f423400b844ba0b58d] Spawned MCP daemon (pid 22590) for /Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:28:54.097Z] INFO  [StorageFactory] [trace=0e60eb971012ea1466735cbc57b2a635] StorageFactory.create: route=legacy-fenced, projectPath=/Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:28:55.957Z] INFO  [McpServer] [trace=0e60eb971012ea1466735cbc57b2a635] MCP runtime ready: 10/10 built-in (insideRepo=true) + 23 platform tool(s), gate=open, manifest=ok
+[2026-12-07T10:28:55.960Z] INFO  [McpDaemon] [trace=0e60eb971012ea1466735cbc57b2a635] MCP daemon listening on /var/folders/11/362xsydx1737cdmlj0mscnrc0000gn/T/.jolli-mcp-501/af18de2fb58f80fc.sock (cwd=/Users/shrushti/Project/ai-shopify-template-builder, version=0.99.18)
+[2026-12-07T10:28:56.044Z] INFO  [McpProxy] [trace=f0b64b1c6d9268f423400b844ba0b58d] Attached to MCP daemon 22590 (v0.99.18) for /Users/shrushti/Project/ai-shopify-template-builder
+[2026-12-07T10:28:56.058Z] INFO  [McpServer] MCP client connected: vscode-agent-host/1.149.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-12-07T10:29:12.568Z] INFO  [SessionStartHook] SessionStartHook invoked (cwd=/Users/shrushti/Project/ai-shopify-template-builder)
+[2026-12-07T10:29:12.569Z] INFO  [RepoProfile] manual-disable read → false (by=manuallyDisabled, pid=22800, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=2026-12-06T14:05:14.593Z)
+[2026-12-07T10:29:12.570Z] INFO  [SessionStartHook] No briefing or reminder generated (skipped or timed out)
+[2026-12-07T10:29:12.572Z] INFO  [EnsureGlobalDaemon] spawned global daemon ensure helper (pid 22826)
+[2026-12-07T10:33:54.996Z] INFO  [StopHook] Stop hook triggered (session=48c09ef1-f16c-49b7-b81d-b2f2036772a2)
+[2026-12-07T10:33:54.998Z] INFO  [RepoProfile] manual-disable read → false (by=manuallyDisabled, pid=44831, cwd=/Users/shrushti/Project/ai-shopify-template-builder, profile=/Users/shrushti/Project/ai-shopify-template-builder/.jolli/jollimemory/profile.json, raw: userDisabled=undefined manuallyDisabled=false fence=2026-12-06T14:05:14.593Z)
+[2026-12-07T10:33:54.998Z] INFO  [StopHook] Hook input — session_id=48c09ef1-f16c-49b7-b81d-b2f2036772a2, transcript_path=/Users/shrushti/.copilot/session-state/48c09ef1-f16c-49b7-b81d-b2f2036772a2/events.jsonl
+[2026-12-07T10:33:55.001Z] INFO  [StopHook] Session saved successfully
+[2026-12-07T10:33:55.098Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-07T10:33:55.098Z] INFO  [PlanService] detectPlans found 0 plans (0 in registry)
+[2026-12-07T10:33:55.098Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-12-07T10:33:55.098Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-07T10:33:55.098Z] INFO  [SkillProjection] projectActiveSkills: 0 active (0 in registry)
+[2026-12-07T10:33:55.121Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-07T10:33:55.199Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=2, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=true/true, copilotChat=true, cline=false/undefined
+[2026-12-07T10:47:38.628Z] INFO  [Installer] Checking Jolli Memory status
+[2026-12-07T10:47:38.628Z] INFO  [PlanService] detectPlans found 0 plans (0 in registry)
+[2026-12-07T10:47:38.628Z] INFO  [NoteService] detectNotes found 0 notes (0 in registry)
+[2026-12-07T10:47:38.628Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-12-07T10:47:38.628Z] INFO  [SkillProjection] projectActiveSkills: 0 active (0 in registry)
+[2026-12-07T10:47:38.653Z] ERROR [OpenCodeDiscoverer] OpenCode scan failed (schema): no such table: session
+[2026-12-07T10:47:38.725Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=false, hermesHook=false, worktreeHooks=true, sessions=2, summaries=0, codex=true/true, gemini=false/undefined, enabledWorktrees=1, opencode=true/true, cursor=false/undefined, copilot=true/true, copilotChat=true, cline=false/undefined

@@ -1,0 +1,11 @@
+{
+	"manuallyDisabled": false,
+	"cutoverAttemptedAtMs": 1796565914560,
+	"cutoverFence": {
+		"reason": "cutover to sqlite",
+		"at": "2026-12-06T14:05:14.593Z",
+		"tips": {
+			"/Users/shrushti/Project/ai-shopify-template-builder": "2ed7afe20407d1280faef6a8ff7b194459226645"
+		}
+	}
+}
