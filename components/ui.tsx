@@ -11,7 +11,7 @@ type ButtonSize = "sm" | "md";
 
 const buttonVariants: Record<ButtonVariant, string> = {
   primary:
-    "border border-transparent bg-primary text-white shadow-sm hover:bg-primary-600 active:bg-[#d94c34] disabled:bg-[#f5c5bb] disabled:text-white",
+    "border border-transparent bg-primary text-[#171a22] shadow-sm hover:bg-primary-400 active:bg-primary-600 disabled:bg-[#f5c5bb] disabled:text-white",
   secondary:
     "border border-[#f2b5a8] bg-white text-[#dc553d] hover:bg-[#fff5f2] active:bg-[#ffebe5] disabled:border-[#eee9e7] disabled:text-[#c8c4c2]",
   ghost:
@@ -40,13 +40,27 @@ export function Button({
   );
 }
 
+type IconButtonVariant = "default" | "primary" | "muted";
+
+const iconButtonVariants: Record<IconButtonVariant, string> = {
+  default:
+    "border-[#f2b5a8] bg-white text-primary hover:bg-primary-100 disabled:border-border disabled:bg-surface-subtle disabled:text-muted-foreground",
+  primary:
+    "border-transparent bg-primary text-[#171a22] hover:bg-primary-400 disabled:border-transparent disabled:bg-[#f5c5bb] disabled:text-white",
+  muted:
+    "border-transparent bg-surface-subtle text-neutral-700 hover:bg-[#eeeae8] disabled:bg-surface-subtle disabled:text-muted-foreground",
+};
+
 export function IconButton({
+  variant = "default",
   className = "",
   ...props
-}: ButtonHTMLAttributes<HTMLButtonElement>) {
+}: ButtonHTMLAttributes<HTMLButtonElement> & {
+  variant?: IconButtonVariant;
+}) {
   return (
     <button
-      className={`inline-flex size-9 items-center justify-center rounded-lg border border-[#f2b5a8] bg-white text-primary hover:bg-primary-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:border-border disabled:bg-surface-subtle disabled:text-muted-foreground ${className}`}
+      className={`inline-flex size-9 items-center justify-center rounded-lg border focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed ${iconButtonVariants[variant]} ${className}`}
       {...props}
     />
   );

@@ -47,11 +47,11 @@ const spacing = [
 
 const radius = [
   { name: "None", value: "0px", className: "rounded-none" },
-  { name: "Sm", value: "6px", className: "rounded-md" },
-  { name: "Md", value: "8px", className: "rounded-lg" },
-  { name: "Lg", value: "12px", className: "rounded-xl" },
-  { name: "Xl", value: "16px", className: "rounded-2xl" },
-  { name: "2xl", value: "20px", className: "rounded-[20px]" },
+  { name: "Sm", value: "6px", className: "rounded-sm" },
+  { name: "Md", value: "8px", className: "rounded-md" },
+  { name: "Lg", value: "12px", className: "rounded-lg" },
+  { name: "Xl", value: "16px", className: "rounded-xl" },
+  { name: "2xl", value: "20px", className: "rounded-2xl" },
   { name: "Full", value: "9999px", className: "rounded-full" },
 ];
 
@@ -301,14 +301,15 @@ export default function DesignSystemPage() {
                   Icon Button
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  <IconButton aria-label="Add item" className="bg-primary text-lg text-white hover:bg-primary-600">
+                  <IconButton
+                    aria-label="Add item"
+                    variant="primary"
+                    className="text-lg"
+                  >
                     +
                   </IconButton>
                   <IconButton aria-label="Add item">+</IconButton>
-                  <IconButton
-                    aria-label="Add item"
-                    className="border-transparent bg-surface-subtle text-neutral-700"
-                  >
+                  <IconButton aria-label="Add item" variant="muted">
                     +
                   </IconButton>
                   <IconButton aria-label="Open in new window">

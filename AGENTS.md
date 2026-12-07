@@ -54,7 +54,10 @@ For every implementation request:
 
 1. Read `AGENTS.md`.
 2. Inspect relevant project files.
-3. Check existing Jolli memory and project decisions.
+3. Check existing Jolli memory and project decisions when Jolli tools are
+   available. If Jolli is unavailable, inaccessible, or has no project memory,
+   continue with repository documentation and Git history; do not block
+   implementation on Jolli setup.
 4. Read current Next.js documentation when APIs may have changed.
 5. Ask a focused question only when there is meaningful ambiguity.
 6. Create a small implementation plan.
@@ -413,16 +416,17 @@ Use deterministic AI fixtures. Do not require live AI calls in the default test 
 
 Use commands already defined in `package.json`.
 
-Typical checks:
+Available project checks:
 
 ```bash
-npm run typecheck
 npm run lint
-npm run test
 npm run build
 ```
 
-Run typecheck, lint, and relevant tests after implementation. Run build when routes, server modules, or configuration changed.
+Use only commands defined in `package.json`. There are no dedicated typecheck or
+test scripts currently; `npm run build` runs Next.js type checking. Run lint
+after implementation and build when routes, server modules, or configuration
+change.
 
 Do not claim a check passed unless it was actually run.
 
